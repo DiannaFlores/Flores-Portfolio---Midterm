@@ -1,0 +1,31 @@
+name: my_portfolio
+description: A new Flutter project.
+
+publish_to: "none" # Remove this if you want to publish
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.2.5
+  cupertino_icons: ^1.0.8
+  http: ^0.13.6
+  # optional for safer keys in development:
+  flutter_dotenv: ^5.0.2  # if you want to store API key in .env (recommended)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/yang.png
+    - assets/cms.png
+    - assets/voclaria.png
+    - assets/bookstore.png
